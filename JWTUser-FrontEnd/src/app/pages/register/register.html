@@ -1,0 +1,50 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 col-lg-4">
+      <div class="card p-4 shadow">
+        <h3 class="text-center mb-4">Register</h3>
+
+        <div class="mb-3 row align-items-center">
+        <label for="username" class="col-sm-4 col-form-label">User</label>
+        <div class="col-sm-8">
+            <input
+            type="text"
+            class="form-control"
+            #usrInput
+            />
+        </div>
+        </div>
+
+        <div class="mb-3 row align-items-center">
+        <label for="password" class="col-sm-4 col-form-label">Password</label>
+        <div class="col-sm-8">
+            <input
+            type="password"
+            class="form-control"
+            #pwInput
+            />
+        </div>
+        </div>
+
+        <div class="mb-3 row align-items-center">
+        <label for="password" class="col-sm-4 col-form-label">Confirm Password</label>
+        <div class="col-sm-8">
+            <input
+            type="password"
+            class="form-control"
+            #pw2Input
+            />
+        </div>
+        </div>
+
+        <div class="d-grid mt-3">
+        <button class="btn btn-primary" (click)="register(usrInput, pwInput, pw2Input)">สมัครสมาชิก</button>
+        </div>
+        <div class="text-center mt-2">
+        <a [routerLink]="['/login']">Login</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
